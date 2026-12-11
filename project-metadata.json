@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "audit-journal-chain",
+  "title": "Audit Journal Chain",
+  "summary": "Build and verify a canonical SHA-256 chain of audit records against a trusted checkpoint.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "library",
+    "example": "from tool import build, verify",
+    "inputs": "Bounded JSON records and trusted expected head/count",
+    "outputs": "Hash chain and verification result",
+    "documentation": "README.md",
+    "limitations": "Not a signature or authenticated log; a trusted external checkpoint is essential."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "audit-log",
+    "hash-chain",
+    "integrity",
+    "python",
+    "security",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "python-library"
+  ],
+  "hashtags": [
+    "#AuditLog",
+    "#HashChain",
+    "#Integrity",
+    "#Python",
+    "#Security",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#PythonLibrary"
+  ],
+  "discovery_text": "Build and verify a canonical SHA-256 chain of audit records against a trusted checkpoint. Inputs: Bounded JSON records and trusted expected head/count. Outputs: Hash chain and verification result. Limits: Not a signature or authenticated log; a trusted external checkpoint is essential.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

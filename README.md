@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Build and verify a canonical SHA-256 chain of audit records against a trusted checkpoint.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | library |
+| Runtime | Python 3.10+ |
+| Input | Bounded JSON records and trusted expected head/count |
+| Output | Hash chain and verification result |
+| Limits | Not a signature or authenticated log; a trusted external checkpoint is essential. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```python
+from tool import build, verify
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#AuditLog #HashChain #Integrity #Python #Security #UnlimitedbdLabs #OpenSource #Automation #PythonLibrary
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Generate and verify a canonical SHA-256 record chain with an externally supplied checkpoint.
 
 ## Usage (Python 3.10+)

@@ -1,0 +1,28 @@
+# Audit Journal Chain
+
+> Build and verify a canonical SHA-256 chain of audit records against a trusted checkpoint.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: library
+- Inputs: Bounded JSON records and trusted expected head/count
+- Outputs: Hash chain and verification result
+- Example: `from tool import build, verify`
+- Limitations: Not a signature or authenticated log; a trusted external checkpoint is essential.
+- Topics: audit-log, hash-chain, integrity, python, security, unlimitedbd-labs, open-source, automation, python-library
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
